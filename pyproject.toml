@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-ollama-prompt-enhancer"
+description = "Enhance prompts with a local Ollama model, with instruction presets and optional reference-image input for vision models."
+version = "0.1.0"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.urls]
+Repository = "https://github.com/butanekoxp/ComfyUI-Ollama-Prompt-Enhancer"
+
+[tool.comfy]
+# TODO: PublisherId is issued when you register at https://registry.comfy.org/
+# PublisherId = ""
+DisplayName = "ComfyUI Ollama Prompt Enhancer"
+Icon = ""
